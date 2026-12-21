@@ -1,5 +1,6 @@
 # imagen con python
 FROM python:3
+LABEL project="api_automation_py"
 
 # label del maintainer
 LABEL maintainer="edwin.taquichiri@jalasoft.com"
